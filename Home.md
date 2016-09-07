@@ -1,5 +1,7 @@
 Bienvenido a la wiki de furosimspark!
 
+Ampliar definicion.
+
 FuroSimspark es una ampliación del codigo original de [SimSpark](http://simspark.sourceforge.net/wiki/index.php/About_SimSpark).
 
 ##   **Instalación**
