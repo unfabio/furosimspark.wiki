@@ -9,7 +9,7 @@ Las estrategias se de cada Jugador y equipo se ubican en
 
 
 
-Donde se obtiene la información de los robos y el ambiente.
+## Donde se obtiene la información de los robos y el ambiente.
 de la Clase SoccerPerceptor de la cual se puede obtener la ubicacion de cada objeto Ejemplo:
 
 `  Vector3f b = soccerPerceptor.GetDriveVec(VO_BALL);`
@@ -19,8 +19,6 @@ de la Clase SoccerPerceptor de la cual se puede obtener la ubicacion de cada obj
 
 
 
+## Ejemplo de estrategia.
 
-
-Ejemplo de estrategia.
-
-Parámetros mas relevantes 
+## Parámetros mas relevantes 
