@@ -6,19 +6,19 @@ Las estrategias se de cada Jugador y equipo se ubican en la carpeta de estrategi
 
 **`/furosimspark/rcssserver3d/rcssagent3d/estrategias/leftFuroBlue`**
 
-Para el Arquero:  `sbarquerol.cpp`  `sbarquerol.h`
+Ejempo el Arquero:  `sbarquerol.cpp`  `sbarquerol.h`
 
-Para el Defensa:  `sbdefensal.cpp`  `sbdefensal.h`
+Ejempo el Defensa:  `sbdefensal.cpp`  `sbdefensal.h`
 
-Para el Delantero: `sbdelanterol.cpp` `sbdelanterol.h`
+Ejempo el Delantero: `sbdelanterol.cpp` `sbdelanterol.h`
 
 **`/furosimspark/rcssserver3d/rcssagent3d/estrategias/rightFuroRed`**
 
-Para el Arquero:  `sbarqueror.cpp``sbarqueror.h`
+Ejempo el Arquero:  `sbarqueror.cpp``sbarqueror.h`
 
-Para el Defensa:  `sbdefensar.cpp` `sbdefensar.h`
+Ejempo el Defensa:  `sbdefensar.cpp` `sbdefensar.h`
 
-Para el Delantero: `sbdelanteror.cpp` `sbdelanteror.h`
+Ejempo el Delantero: `sbdelanteror.cpp` `sbdelanteror.h`
 
 
 
