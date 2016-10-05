@@ -48,5 +48,14 @@ Obtiene el equipo al cual pertenece "left", "right".
 
 
 ## Ejemplo de estrategia.
+Este puede ser un Ejemplo para que el delantero Siga el balón:
+
+`string SBDelanteroL::Accion()`
+`{`
+    `Vector3f b = soccerPerceptor.GetDriveVec(VO_BALL);`
+    `return Ir(b);`
+`}`
+
+
 
 ## Parámetros mas relevantes 
