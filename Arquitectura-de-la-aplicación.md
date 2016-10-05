@@ -51,9 +51,13 @@ Obtiene el equipo al cual pertenece "left", "right".
 Este puede ser un Ejemplo para que el delantero Siga el balón:
 
 `string SBDelanteroL::Accion()
+
 {
+
     Vector3f b = soccerPerceptor.GetDriveVec(VO_BALL);
+
     return Ir(b);
+
 }`
 
 
