@@ -40,6 +40,7 @@ Obtiene mi Ubicacion en la cancha
 `  Vector3f myPos = soccerPerceptor.getMyPos();`
 
 Obtiene el estado actual del Juego Ejemplo  "BeforeKickOff",  "KickOff_Left",  "PlayOn", "KickIn_Right".
+el listado completo esta [aqui](../tree/master/rcssserver3d/plugin/soccer/soccertypes.h)
 
 `string estado = soccerPerceptor.getEstado();`
 
@@ -65,8 +66,7 @@ Este puede ser un Ejemplo para que el delantero Siga el balón:
 
     }
 
-
-
+Se puede ver mas completo en el archivo [sbdelanterol.cpp](../tree/master/rcssserver3d/rcssagent3d/estrategias/leftFuroBlue/sbdelanterol.cpp)
 
 
 
