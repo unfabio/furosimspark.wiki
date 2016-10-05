@@ -2,7 +2,7 @@
 ## Definición de las clases.
 ![clases](https://cloud.githubusercontent.com/assets/4543177/19096728/3ef013c8-8a64-11e6-85a6-6d99dfdca2f6.png)
 ## Donde se colocan las estrategias.
-Las estrategias se de cada Jugador y equipo se ubican en  
+Las estrategias se de cada Jugador y equipo se ubican en la carpeta de estrategias separadas para cada Equipo 
 
 **`/furosimspark/rcssserver3d/rcssagent3d/estrategias/leftFuroBlue`**
 
