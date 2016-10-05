@@ -32,6 +32,11 @@ de la Clase SoccerPerceptor de la cual se puede obtener la ubicacion de cada obj
 
 `  Vector3f myPos = soccerPerceptor.getMyPos();`
 
+`string estado = soccerPerceptor.getEstado();`
+
+`string team = soccerPerceptor.getTeam();`
+
+
 ## Ejemplo de estrategia.
 
 ## Parámetros mas relevantes 
