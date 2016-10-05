@@ -50,8 +50,9 @@ Obtiene el equipo al cual pertenece "left", "right".
 ## Ejemplo de estrategia.
 Este puede ser un Ejemplo para que el delantero Siga el balón:
 
+    #include "sbdelanterol.h"
 
-
+    using namespace salt;
 
     string SBDelanteroL::Accion()
 
