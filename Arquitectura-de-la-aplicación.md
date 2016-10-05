@@ -24,16 +24,23 @@ Ejempo el Delantero: `sbdelanteror.cpp` `sbdelanteror.h`
 
 
 ## Donde se obtiene la información de los robos y el ambiente.
-de la Clase SoccerPerceptor de la cual se puede obtener la ubicacion de cada objeto Ejemplo:
+La informacíon de los robots y del ambiente se pueden obtener de la Clase SoccerPerceptor de la cual se puede obtener la ubicacion de cada objeto Ejemplo:
 
+//Obtiene la ubicacón de la Bola
 `  Vector3f b = soccerPerceptor.GetDriveVec(VO_BALL);`
 
-`  Vector3f g2 = soccerPerceptor.GetDriveVec(G2L);`
+//Obtiene la Ubicacion del palo derecho de la arco rival
+
+`  Vector3f g2 = soccerPerceptor.GetDriveVec(G2R);`
+
+//Obtiene mi Ubicacion en la cancha
 
 `  Vector3f myPos = soccerPerceptor.getMyPos();`
 
+//Obtiene el estado actual del Juego Ejemplo  "BeforeKickOff",  "KickOff_Left",  "PlayOn", "KickIn_Right",
 `string estado = soccerPerceptor.getEstado();`
 
+// Obtiene el equipo al cual pertenece "left", "right"
 `string team = soccerPerceptor.getTeam();`
 
 
