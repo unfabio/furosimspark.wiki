@@ -50,7 +50,8 @@ Obtiene el equipo al cual pertenece "left", "right".
 ## Ejemplo de estrategia.
 Este puede ser un Ejemplo para que el delantero Siga el balón:
 
-`string SBDelanteroL::Accion()
+`
+string SBDelanteroL::Accion()
 
 {
 
@@ -58,7 +59,8 @@ Este puede ser un Ejemplo para que el delantero Siga el balón:
 
     return Ir(b);
 
-}`
+}
+`
 
 
 
