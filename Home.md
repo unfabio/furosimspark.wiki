@@ -1,5 +1,7 @@
 Bienvenido a la wiki de furosimspark!
 
+![10000201000003250000020bab8b710b](https://cloud.githubusercontent.com/assets/4543177/20611084/b881d5c0-b271-11e6-82f0-00840cc77bc5.png)
+
 Ampliar definicion.
 
 FuroSimspark es una ampliación del codigo original de [SimSpark](http://simspark.sourceforge.net/wiki/index.php/About_SimSpark).
