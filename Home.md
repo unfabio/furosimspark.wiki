@@ -13,7 +13,10 @@ FuroSimspark es una ampliación del codigo original de [SimSpark](http://simspar
 
 ### Instalar dependencias
 
-`sudo apt-get install g++ subversion cmake libfreetype6-dev libode-dev libsdl-dev ruby ruby-dev libdevil-dev libboost-dev libboost-thread-dev libboost-regex-dev libboost-system-dev qt4-defaul`
+
+`sudo apt-get update`
+
+`sudo apt-get install g++ subversion cmake libfreetype6-dev libode-dev libsdl-dev ruby ruby-dev libdevil-dev libboost-dev libboost-thread-dev libboost-regex-dev libboost-system-dev qt4-default libglu1-mesa-dev freeglut3-dev mesa-common-dev libqt4-opengl-dev`
 
 ### Descargar la aplicacion:
 
