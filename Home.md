@@ -42,6 +42,11 @@ FuroSimspark es una ampliación del codigo original de [SimSpark](http://simspar
      `sudo make install`
      `sudo ldconfig`
 
+### Iniciar
+
+     `cd furosimspark/rcssserver3d`
+     `./start.sh`
+
 Si tiene inconvenientes puede validar en:
 [Manual de instalación Simspark](http://simspark.sourceforge.net/wiki/index.php/Installation_on_Linux)
 
